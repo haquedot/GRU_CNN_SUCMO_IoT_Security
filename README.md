@@ -1,7 +1,7 @@
 # 🔐 IoT Security IDS: GRU-CNN + SUCMO Algorithm
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/gru-cnn-sucmo-iot-ids/blob/main/GRU_CNN_SUCMO_IoT_Security.ipynb)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gru-cnn-sucmo-iot-ids.streamlit.app)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1N9QzkHTVEAmIp3uoP12qG3rzQLEAbbm8?usp=sharing)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://grucnnsucmoiotsecurity-aquib.streamlit.app/)
 
 > **Paper Implementation:** *"Advances to IoT security using a GRU-CNN deep learning model trained on SUCMO algorithm"*
 > Scientific Reports (2025) 15:16485 · [DOI: 10.1038/s41598-025-99574-9](https://doi.org/10.1038/s41598-025-99574-9)
@@ -128,10 +128,12 @@ cd gru-cnn-sucmo-iot-ids
 pip install -r requirements.txt
 ```
 
+Note: `tensorflow` is intentionally not included in deployment requirements because Streamlit Cloud currently runs Python 3.14, where stable TensorFlow wheels may be unavailable. The Streamlit app in this repo uses a NumPy-based training demo and runs without TensorFlow.
+
 ### 3. Run Streamlit GUI
 
 ```bash
-streamlit run streamlit_app.py
+streamlit run app.py
 ```
 
 Then open **http://localhost:8501** in your browser.
@@ -157,7 +159,7 @@ Then open **http://localhost:8501** in your browser.
 gru-cnn-sucmo-iot-ids/
 │
 ├── GRU_CNN_SUCMO_IoT_Security.ipynb   # Google Colab notebook
-├── streamlit_app.py                    # Streamlit GUI application
+├── app.py                              # Streamlit GUI application
 ├── requirements.txt                    # Python dependencies
 └── README.md                           # This file
 ```
